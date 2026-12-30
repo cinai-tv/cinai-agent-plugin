@@ -1,0 +1,25 @@
+{
+  "name": "cinai",
+  "version": "1.4.0",
+  "description": "Create images, videos and voiceovers with your CinAI account, build CinAI Canvas workflows and stage 3D World scenes. Needs a CinAI account; generations use your CinAI credits, and Claude tells you the cost first.",
+  "author": {
+    "name": "CinAI",
+    "email": "support@cinai.tv",
+    "url": "https://cinai.tv"
+  },
+  "homepage": "https://cinai.tv",
+  "repository": "https://github.com/cinai-tv/cinai-agent-plugin",
+  "license": "MIT",
+  "icon": "./assets/logo-256.png",
+  "privacyPolicyUrl": "https://api.cinai.tv/privacy",
+  "keywords": [
+    "cinai",
+    "image",
+    "video",
+    "voiceover",
+    "canvas",
+    "short-drama",
+    "3d-world"
+  ],
+  "mcpServers": "./.mcp.json"
+}
