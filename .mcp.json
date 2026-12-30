@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "cinai": {
+    "CinAI": {
       "type": "http",
       "url": "https://api.cinai.tv/api/mcp"
     }

@@ -1,7 +1,7 @@
 {
   "name": "cinai",
   "displayName": "CinAI",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Create images, videos and voiceovers with your CinAI account, build CinAI Canvas workflows and stage 3D World scenes. Needs a CinAI account; generations use your CinAI credits, and Claude tells you the cost first.",
   "author": {
     "name": "CinAI",
