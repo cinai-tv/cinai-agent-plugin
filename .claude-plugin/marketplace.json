@@ -8,9 +8,10 @@
   "plugins": [
     {
       "name": "cinai",
+      "displayName": "CinAI",
       "source": "./",
       "description": "Create images, videos and voiceovers with your CinAI account, build CinAI Canvas workflows and stage 3D World scenes. Needs a CinAI account; generations use your CinAI credits, and Claude tells you the cost first.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": {
         "name": "CinAI",
         "url": "https://cinai.tv"
